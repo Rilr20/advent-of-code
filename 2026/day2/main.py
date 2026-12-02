@@ -42,4 +42,25 @@ def traverse(road, road_position, char, first):
 
         
 def part2(file):
-    return 0
+    """
+    in order
+    RVBGOY
+    """
+    char_count = {}
+    for char in file:
+        if char not in char_count:
+            char_count[char] = 1
+        else:
+            char_count[char] = char_count[char]+1
+    # print(items)
+    order = ['r', 'v', 'b', 'g', 'y', 'o']
+
+    sorted_data = dict(sorted(char_count.items(), key=lambda item: order.index(item[0])))
+    # print(sorted_data)
+    string = ""
+    for char in sorted_data:
+        string += char * sorted_data[char] 
+    # print(string)
+    res = part1(string)
+    # print(res)
+    return res

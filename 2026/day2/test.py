@@ -58,7 +58,7 @@ def part_1_test_real_input():
 
 
 def part_2_test_example_1():
-    file = get_file("example.txt")
+    file = get_file("example5.txt")
     expected = 0
     result = part2(file)
 
@@ -80,7 +80,7 @@ if __name__ == "__main__":
     part_1_test_example_4()
     part_1_test_real_input()
 
-    # part_2_test_example_1()
+    part_2_test_example_1()
     # part_2_test_example_2()
-    # part_2_test_real_input()
+    part_2_test_real_input()
 
